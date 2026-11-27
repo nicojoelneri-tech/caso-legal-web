@@ -7,7 +7,7 @@
     {
       "source": "/(.*)",
       "has": [{ "type": "host", "value": "caso-legal-web.vercel.app" }],
-      "destination": "https://casolegal.com.ar/$1",
+      "destination": "https://www.casolegal.com.ar/$1",
       "permanent": true
     },
     {
